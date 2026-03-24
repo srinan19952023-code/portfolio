@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Nandhini Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+   
+<body>
+
+    <div class="main-container">
+
+        <div class="header">
+            <h2>My Portfolio</h2>
+
+            <div class="navbar">
+
+                <a href="#about">About Us</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    
+        <div class="banner">
+          
+            <p>Hello, i’m Sri nandhini</p>
+            <h1>Web Developer + <br>
+                UI Designer</h1>
+                <p class="para">Creating beautiful and interactive digital experiences </p>
+        <button id="viewWorkBtn">View My Work</button>
+            </div>
+
+<div class="hero" id="about">
+
+    <div class="hero-left">
+ <h2>About Us</h2>
+ <p>I’m a passionate UI Developer and Designer with a strong graphic design background. I create user-friendly and visually appealing web interfaces using HTML, CSS, and JavaScript. With my design experience, I focus on crafting interfaces that are not only functional but also beautiful and intuitive.</p>
+</div>
+
+<div class="hero-right">
+    <h2>Skills</h2>
+         <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Basic JavaScript</li>
+        <li>Responsive Design</li>
+        <li>UI/UX</li>
+        <li>Photoshop</li>
+        <li>Illustrator</li>
+        <li>Figma</li>
+      </ul>
+    
+</div>
+</div>
+
+<h2 id="projects-title" style="color:white; text-align:center; margin-top:50px; font-family: 'Poppins', sans-serif;">Projects</h2>
+    <div class="cards" id="projects">
+
+        <div class="card">
+          
+            <img src="E-commerce -01.png" alt="E-commerce-image">
+            <h3>E-commerce Page</h3>
+            <p>Recreated a responsive e-commerce page using HTML and CSS. Focused on layout, navigation, and product display.</p>
+            <button class="githubBtn" data-link="https://github.com/srinan19952023-code/e-commerce" >View on GitHub</button>
+        </div>
+
+        <div class="card">
+            <img src="Travel blog.png">
+            <h3>Travel Blog Page</h3>
+            <p>Designed a blog card layout with images and titles. Practiced Flexbox for responsive card arrangement.</p>
+            <button class="githubBtn" data-link="https://github.com/srinan19952023-code/Travel-Blog">View on GitHub</button>
+        </div>
+
+        <div class="card">
+    <img src="Portfolio website.png" alt="Project 3">
+    <h3>Portfolio Website</h3>
+    <p>Designed and developed a personal portfolio using HTML and CSS with responsive layout.</p>
+    <button class="githubBtn" data-link="https://github.com/srinan19952023-code/Portfolio">View on GitHub</button>
+</div>
+
+<div class="card">
+    <img src="Landing page.png" alt="Project 4">
+    <h3>Landing Page</h3>
+    <p>Created a modern landing page with clean UI and smooth layout using Flexbox.</p>
+    <button class="githubBtn" data-link="https://github.com/srinan19952023-code/Landing-page">View on GitHub</button>
+</div>
+
+    </div>
+
+
+<div class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>"Passionate about building scalable web applications and solving architectural challenges.<br> I'm currently open to new developer opportunities—let's connect."</p>
+    <div class="link">
+    <a href="mailto:email@example.com">Email Me</a>
+    <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+</div>
+</div>
+
+    </div>
+
+    <script id="fix1">
+document.getElementById("viewWorkBtn").addEventListener("click", function() {
+    document.getElementById("projects").scrollIntoView({
+        behavior: "smooth"
+    });
+});
+document.querySelectorAll(".githubBtn").forEach(button => {
+    button.addEventListener("click", function() {
+        window.open(this.getAttribute("data-link"), "_blank");
+    });
+});
+
+
+</script>
+</body>
+</html>
